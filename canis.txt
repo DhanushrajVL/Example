@@ -1,1 +1,1 @@
-i love food
+int a=5
